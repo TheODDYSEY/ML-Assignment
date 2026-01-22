@@ -49,8 +49,34 @@ jupyter notebook lora_implementation.ipynb
 jupyter notebook sms_spam_cleaning.ipynb
 ```
 
-
 ---
+
+## 📦 Requirements
+
+### Core Dependencies
+
+```
+numpy>=1.21.0
+pandas>=1.3.0
+matplotlib>=3.4.0
+seaborn>=0.11.0
+torch>=1.9.0
+jupyter>=1.0.0
+```
+
+### Task-Specific Requirements
+
+**Task 1**: NumPy, Matplotlib
+
+**Task 2**: PyTorch, NumPy
+
+**Task 3**: Pandas, NumPy, Matplotlib, Seaborn
+
+Install all dependencies:
+```bash
+pip install numpy pandas matplotlib seaborn torch jupyter
+```
+
 
 ## 📚 Tasks
 
@@ -142,31 +168,6 @@ jupyter notebook sms_spam_cleaning.ipynb
 **Dataset**: [SMS Spam Collection Dataset](https://www.kaggle.com/datasets/uciml/sms-spam-collection-dataset)
 
 
----
-
-## 📦 Requirements
-
-### Core Dependencies
-
-```
-numpy>=1.21.0
-pandas>=1.3.0
-matplotlib>=3.4.0
-seaborn>=0.11.0
-torch>=1.9.0
-jupyter>=1.0.0
-```
-
-### Task-Specific Requirements
-
-**Task 1**: NumPy, Matplotlib
-**Task 2**: PyTorch, NumPy
-**Task 3**: Pandas, NumPy, Matplotlib, Seaborn
-
-Install all dependencies:
-```bash
-pip install numpy pandas matplotlib seaborn torch jupyter
-```
 
 ---
 
