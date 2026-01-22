@@ -25,7 +25,7 @@ Each task is implemented in a separate Jupyter notebook with detailed explanatio
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
+git clone https://github.com/TheODDYSEY/ML-Assignment
 
 cd ML-Assignment
 ```
